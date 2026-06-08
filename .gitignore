@@ -27,4 +27,5 @@ dist-ssr
 .env
 .env.local
 server/config/firebase-credentials.json
+server/config/bases-de-datos-a2909-firebase-adminsdk-fbsvc-cdea57f518.json
 firebase-credentials.json
