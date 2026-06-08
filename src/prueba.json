@@ -1,0 +1,42 @@
+[
+{"type":"header","version":"5.2.1","comment":"Export to JSON plugin for PHPMyAdmin"},
+{"type":"database","name":"prueba"},
+{"type":"table","name":"auditoria","database":"prueba","data":
+[
+{"id":"1","usuario_id":"1","cambio":"Actualizado","fecha":"2026-02-09 16:40:11"},
+{"id":"2","usuario_id":"2","cambio":"78","fecha":"2026-03-19 00:00:00"}
+]
+}
+,{"type":"table","name":"clientes","database":"prueba","data":
+[
+{"id":"1","email":"correo@ejemplo.com"}
+]
+}
+,{"type":"table","name":"logs","database":"prueba","data":
+[
+{"id":"2","mensaje":"perroooooooooo","fecha":"2026-03-26 00:00:00"}
+]
+}
+,{"type":"table","name":"pedidos","database":"prueba","data":
+[
+{"id":"1","producto_id":"1","cantidad":"5","fecha":"2026-02-09 16:35:08"},
+{"id":"2","producto_id":"2","cantidad":"45","fecha":"0000-00-00 00:00:00"}
+]
+}
+,{"type":"table","name":"reportes","database":"prueba","data":
+[
+{"id":"1","mes":"2","total_ventas":"2300.00"}
+]
+}
+,{"type":"table","name":"usuarios","database":"prueba","data":
+[
+{"id":"1","nombre":"Juan Pérez"}
+]
+}
+,{"type":"table","name":"ventas","database":"prueba","data":
+[
+{"id":"1","monto":"1500.00","fecha":"2026-02-09"},
+{"id":"2","monto":"800.00","fecha":"2026-02-09"}
+]
+}
+]

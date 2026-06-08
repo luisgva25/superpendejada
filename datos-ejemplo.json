@@ -1,0 +1,90 @@
+{
+  "auditoria": [
+    {
+      "id": 1,
+      "usuario_id": 1,
+      "cambio": "Creó nuevo producto",
+      "fecha": "2024-01-15"
+    },
+    {
+      "id": 2,
+      "usuario_id": 2,
+      "cambio": "Modificó precio",
+      "fecha": "2024-01-16"
+    }
+  ],
+  "logs": [
+    {
+      "id": 1,
+      "mensaje": "Usuario admin conectado",
+      "fecha": "2024-01-15"
+    },
+    {
+      "id": 2,
+      "mensaje": "Conexión fallida desde IP 192.168.1.1",
+      "fecha": "2024-01-15"
+    }
+  ],
+  "pedidos": [
+    {
+      "id": 1,
+      "producto_id": 10,
+      "cantidad": 5,
+      "fecha": "2024-01-14"
+    },
+    {
+      "id": 2,
+      "producto_id": 20,
+      "cantidad": 2,
+      "fecha": "2024-01-15"
+    }
+  ],
+  "ventas": [
+    {
+      "id": 1,
+      "mes": "Enero 2024",
+      "total_ventas": 15000.50
+    },
+    {
+      "id": 2,
+      "mes": "Febrero 2024",
+      "total_ventas": 18500.75
+    }
+  ],
+  "clientes": [
+    {
+      "id": 1,
+      "nombre": "Juan Pérez"
+    },
+    {
+      "id": 2,
+      "nombre": "María García"
+    },
+    {
+      "id": 3,
+      "nombre": "Carlos López"
+    }
+  ],
+  "reportes": [
+    {
+      "id": 1,
+      "monto": 5000.00,
+      "fecha": "2024-01-15"
+    },
+    {
+      "id": 2,
+      "monto": 7500.00,
+      "fecha": "2024-01-16"
+    }
+  ],
+  "usuarios": [
+    {
+      "id": 1,
+      "nombre": "Admin Usuario"
+    },
+    {
+      "id": 2,
+      "nombre": "Usuario Normal"
+    }
+  ]
+}
